@@ -1,3 +1,5 @@
+![Atlas del cuerpo humano](atlas-heading.png)
+
 # Atlas del cuerpo humano
 
 Atlas interactivo del cuerpo humano para Ciencias Naturales de 6.º de Primaria, basado en las páginas 26–35 del libro.
