@@ -1,4 +1,4 @@
-![Atlas del cuerpo humano](atlas-heading.png)
+![Atlas del cuerpo humano](atlas-heading-v2.png)
 
 # Atlas del cuerpo humano
 
