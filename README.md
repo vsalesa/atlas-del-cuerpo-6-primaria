@@ -4,6 +4,8 @@
 
 Atlas interactivo del cuerpo humano para Ciencias Naturales de 6.º de Primaria, basado en las páginas 26–35 del libro.
 
+**Demo en vivo:** [vsalesa.github.io/atlas-del-cuerpo-6-primaria](https://vsalesa.github.io/atlas-del-cuerpo-6-primaria/)
+
 ## Qué incluye
 
 - Cinco temas
